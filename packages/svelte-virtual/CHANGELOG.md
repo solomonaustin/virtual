@@ -1,5 +1,12 @@
 # @tanstack/svelte-virtual
 
+## 3.13.36
+
+### Patch Changes
+
+- Updated dependencies [[`d2cf98b`](https://github.com/TanStack/virtual/commit/d2cf98beea1696c7187c06b57c9e724d1957963c)]:
+  - @tanstack/virtual-core@3.17.8
+
 ## 3.13.35
 
 ### Patch Changes
